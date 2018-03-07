@@ -1,12 +1,13 @@
 This section presents the list of AT commands used for interfacing with the ATMEGA328P MCU in the USB HUB Camera Board using a usb-serial FTDI interface, together with a detailed description of their functions and examples of use.
 
-##### Table of Content
-[AT](#at)[AT+VERSION?](#version)
-[AT+STOP](#stop)
-[AT+START](#start)
-[AT+TRIGGER](#trigger)
-[AT+PERIOD?](#period?)
-[AT+PERIOD=VALUE](#period=)
+##### Table of Content 
+[AT](#at)  
+[AT+VERSION?](#version)  
+[AT+STOP](#stop)  
+[AT+START](#start)  
+[AT+TRIGGER](#trigger)  
+[AT+PERIOD?](#period?)  
+[AT+PERIOD=VALUE](#period=)  
 
 <a name="at"/>
 
@@ -25,92 +26,91 @@ Response:
 
 <a name="version"/>
 
-* #### **AT+VERSION?** ####
+## AT+VERSION?
 
-    Checks for the hardware and firmware versions
+Checks for the hardware and firmware versions
 
-    Example:
+Example:
+```
+AT+VERSION?
+```
+Response:
+```
+> Hardware version: v1.0
+> Firmware version: v1.1
+```
 
-        AT+VERSION?
-
-    Response:
-
-        > Hardware version: v1.0
-        > Firmware version: v1.1
-
-* * *
 <a name="stop"/>
 
-* #### **AT+STOP** ####
+## AT+STOP
 
-    Stops the automatic trigger mode
+Stops the automatic trigger mode
 
-    Example:
+Example:
+```
+AT+STOP
+```
+Response:
+```
+Automatic trigger mode stopped
+```
 
-        AT+STOP
-
-    Response:
-
-        Automatic trigger mode stopped
-
-* * *
 <a name="start"/>
 
-* #### **AT+START** ####
+## AT+START
 
-    Starts the automatic trigger mode
+Starts the automatic trigger mode
 
-    Example:
+Example:
+```
+AT+START
+```
+Response:
+```
+Automatic trigger mode started
+```
 
-        AT+START
-
-    Response:
-
-        Automatic trigger mode started
-
-* * *
 <a name="trigger"/>
 
-* #### **AT+TRIGGER** ####
+## AT+TRIGGER
 
-    Sends a single trigger pulse
+Sends a single trigger pulse
 
-    Example:
+Example:
+```
+AT+TRIGGER
+```
+Response:
+```
+Sending single trigger signal
+```
 
-        AT+TRIGGER
-
-    Response:
-
-        Sending single trigger signal
-
-* * *
 <a name="period?"/>
 
-* #### **AT+PERIOD?** ####
+## AT+PERIOD?
 
-    Requests the current automatic trigger period
+Requests the current automatic trigger period
 
-    Example:
+Example:
+```
+AT+PERIOD?
+```
+Response:
+```
+Trigger period (ms) = 1000
+```
 
-        AT+PERIOD?
-
-    Response:
-
-        Trigger period (ms) = 1000
-
-* * *
 <a name="period="/>
 
-* #### **AT+PERIOD=VALUE** ####
+## AT+PERIOD=VALUE
 
-    Sets the period of the automatic trigger to the value specified by VALUE. VALUE must be an integer in milliseconds
+Sets the period of the automatic trigger to the value specified by VALUE. VALUE must be an integer in milliseconds
 
-    Example:
-
-        AT+PERIOD=500
-
-    Response:
-
-        Trigger period (ms) = 500
-
-* * *
+Example:
+```
+AT+PERIOD=500
+```
+Response:
+```
+Trigger period (ms) = 500
+```
