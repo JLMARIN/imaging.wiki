@@ -1,39 +1,28 @@
-# AT commands
-
 This section presents the list of AT commands used for interfacing with the ATMEGA328P MCU in the USB HUB Camera Board using a usb-serial FTDI interface, together with a detailed description of their functions and examples of use.
 
-**Table of Content**
-
-[AT](#at)
-
-[AT+VERSION?](#version)
-
+##### Table of Content
+[AT](#at)[AT+VERSION?](#version)
 [AT+STOP](#stop)
-
 [AT+START](#start)
-
 [AT+TRIGGER](#trigger)
-
 [AT+PERIOD?](#period?)
+[AT+PERIOD=VALUE](#period=)
 
-[AT+PERIOD=<value>](#period=)
-
-* * *
 <a name="at"/>
 
-* #### **AT** ####
+## AT
 
-    Checks if device is connected and alive
+Checks if device is connected and alive
 
-    Example:
+Example:
+```
+AT
+```
+Response:
+```
+> OK
+```
 
-        AT
-
-    Response:
-
-        > OK
-
-* * *
 <a name="version"/>
 
 * #### **AT+VERSION?** ####
