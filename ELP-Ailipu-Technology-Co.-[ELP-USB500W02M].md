@@ -30,19 +30,19 @@
 
 |  **Parameter** | **type** | **min** | **max** | **step** | **default** |
 |  -------- | :------: | :------: | :------: | :------: | :------: |
-|  Brightness | int |  | 15 | 1 | 8 |
-|  Contrast | int |  | 15 | 1 | 8 |
-|  Hue | int | -10 | 10 | 1 |  |
-|  Saturation | int |  | 15 | 1 | 7 |
-|  Sharpness | int |  | 15 | 1 | 6 |
+|  Brightness | int | 0 | 15 | 1 | 8 |
+|  Contrast | int | 0 | 15 | 1 | 8 |
+|  Hue | int | -10 | 10 | 1 | 0 |
+|  Saturation | int | 0 | 15 | 1 | 7 |
+|  Sharpness | int | 0 | 15 | 1 | 6 |
 |  Gamma | int | 1 | 10 | 1 | 7 |
 |  White Balance Temperature Auto | bool | - | - | - | 1 |
 |  White Balance Temperature | int | 2800 | 6500 | 1 | 2800 |
-|  Backlight Compensation | int |  | 1 | 1 |  |
-|  PowerLine Freq. (Anti Flicker) | menu |  | 2 | - | 2 |
+|  Backlight Compensation | int | 0 | 1 | 1 | 0 |
+|  PowerLine Freq. (Anti Flicker) | menu | 0 | 2 | - | 2 |
 |  Focus Auto | bool | - | - | - | 1 |
-|  Focus | int |  | 21 | 1 | 16 |
-|  Exposure Auto | menu |  | 3 | - | 3 |
+|  Focus | int | 0 | 21 | 1 | 16 |
+|  Exposure Auto | menu | 0 | 3 | - | 3 |
 |  Exposure | int | 4 | 5000 | 1 | 625 |
 
 ## Resolutions, Output Formats, and Frame Rates
