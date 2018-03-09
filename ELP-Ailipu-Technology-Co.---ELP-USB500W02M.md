@@ -4,6 +4,8 @@
 * Manufacturer  : **ELP Ailipu Technology Co.**
 * Interface     : **USB 2.0**
 
+![](https://trello-attachments.s3.amazonaws.com/56f1d90e49dfd705dfd3db0f/573b848c48caa072fe8e4097/08a99cb1aaa13d73ff5a48765c6b84ee/e2f374bbae67eabb6ba000e34ab8b323.image.300x300.jpg)
+
 ## Sensor Information
 
 |  **Parameter** | **Value** |
